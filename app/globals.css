@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #ea580c;
+  --brand-dark: #c2410c;
+  --good: #16a34a;
+  --warn: #d97706;
+  --bad: #dc2626;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background: #fff7ed;
+  color: #1f2937;
+}
+
+a {
+  color: var(--brand);
+}
